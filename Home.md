@@ -41,12 +41,21 @@ $ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSR/medic/release/lib/2
 ```
 
 PYTHONPATHに "py/[MAYAVERSION]"を設定
+
+ex)
 ```sh
 $ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSR/medic/release/py/2018
 ```
 
+Plugins
 
+MedicのKarteとTesterは次の環境変数で追加することができます。"MEDIC_KARTE_PATH", "MEDIC_TESTER_PATH"
 
+ex)
+```sh
+$ export MEDIC_KARTE_PATH =$MEDIC_KARTE_PATH:/User/MEDICUSR/medic/release/plugins/2018/Karte
+$ export MEDIC_TESTER_PATH =$MEDIC_KARTE_PATH:/User/MEDICUSR/medic/release/plugins/2018/Tester
+```
 
 
 
