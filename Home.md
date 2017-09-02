@@ -23,7 +23,7 @@ $ scons with-maya=[Version or Maya install directory]
 
 # Environment
 
-Pacakgeを使用する場合
+## Pacakgeを使用する場合
 
 MAYA_MODULE_PATHにpackageのdirectoryを追加
 
@@ -31,7 +31,7 @@ ex)
 ```sh
 $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ```
-manual設定
+## manual設定
 
 windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加
 
@@ -47,7 +47,7 @@ ex)
 $ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSR/medic/release/py/2018
 ```
 
-Plugins
+## Plugins
 
 MedicのKarteとTesterは次の環境変数で追加することができます。"MEDIC_KARTE_PATH", "MEDIC_TESTER_PATH"
 
@@ -64,13 +64,13 @@ $ export MEDIC_TESTER_PATH=$MEDIC_TESTER_PATH:/User/MEDICUSR/medic/release/plugi
 # Usage
 
 
-UIを使用する場合
+## UIを使用する場合
 ```python
 import medicUI
 medicUI.Show()
 ```
 
-medicはUI無しで使用できます。
+## medicはUI無しで使用できます。
 
 ```python
 import medic
