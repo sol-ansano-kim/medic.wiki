@@ -33,6 +33,7 @@ $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ```
 ## manual設定
 
+### lib
 windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加
 
 ex)
@@ -40,6 +41,7 @@ ex)
 $ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSR/medic/release/lib/2018
 ```
 
+### python
 PYTHONPATHに "py/[MAYAVERSION]"を設定
 
 ex)
@@ -47,7 +49,7 @@ ex)
 $ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSR/medic/release/py/2018
 ```
 
-## Plugins
+### Plugins
 
 MedicのKarteとTesterは次の環境変数で追加することができます。"MEDIC_KARTE_PATH", "MEDIC_TESTER_PATH"
 
