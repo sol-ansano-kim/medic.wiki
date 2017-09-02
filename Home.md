@@ -59,7 +59,8 @@ reports = visitor.report(tester)
 
 karte毎テストする
 ```python
-reports = visitor.testAll(karte_all)
+visitor.testAll(karte_all)
+reports = visitor.reportAll()
 ```
 
 
