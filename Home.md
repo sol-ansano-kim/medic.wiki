@@ -29,13 +29,14 @@ MAYA_MODULE_PATHにpackageのdirectoryを追加
 
 manual設定
 
-windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/<MAYAVERSION>"を追加
+windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加
+
 ex)
 ```sh
 $ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSER/medic/release/lib/2018
 ```
 
-PYTHONPATHに "py/<MAYAVERSION>"を設定
+PYTHONPATHに "py/[MAYAVERSION]"を設定
 ```sh
 $ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSER/medic/release/py/2018
 ```
