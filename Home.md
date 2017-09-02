@@ -16,7 +16,7 @@ $ git submodule update --init
 
 Run the scons command.
 ```sh
-$ scons with-maya=<Version or Maya install directory> 
+$ scons with-maya=[Version or Maya install directory]
 ```
 
 ***
