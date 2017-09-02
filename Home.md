@@ -7,20 +7,16 @@ Welcome to the medic wiki!
 Required:
 [SCons](http://www.scons.org)
 
-Download and initialize medic.
+Clone the Medic repository and submodules.
 ```sh
 $ git clone https://github.com/sol-ansano-kim/medic
 $ cd medic
 $ git submodule update --init
 ```
 
-build
+Run the scons command.
 ```sh
-$ scons with-maya=<Version or Maya install directory>
-```
-parallel  build
-```sh
-$ scons with-maya=<Version or Maya install directory> -j<jobs num>
+$ scons with-maya=<Version or Maya install directory> 
 ```
 
 ***
