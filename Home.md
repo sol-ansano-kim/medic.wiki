@@ -48,17 +48,20 @@ visitorの作成
 visitor = medic.Visitor()
 ```
 
-karte毎テストする
-```python
-reports = visitor.testAll(karte_all)
-```
-
+testerを取得しテストする
 ```python
 #tester = manager.tester(<tester name>)
 tester = manager.tester("HasLayer")
 visitor.test(karte_all, tester)
 reports = visitor.report(tester)
 ```
+
+
+karte毎テストする
+```python
+reports = visitor.testAll(karte_all)
+```
+
 
 
 ***
