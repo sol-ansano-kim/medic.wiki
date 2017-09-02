@@ -27,18 +27,22 @@ Pacakgeを使用する場合
 
 MAYA_MODULE_PATHにpackageのdirectoryを追加
 
+ex)
+```sh
+$ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
+```
 manual設定
 
 windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加
 
 ex)
 ```sh
-$ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSER/medic/release/lib/2018
+$ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSR/medic/release/lib/2018
 ```
 
 PYTHONPATHに "py/[MAYAVERSION]"を設定
 ```sh
-$ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSER/medic/release/py/2018
+$ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSR/medic/release/py/2018
 ```
 
 
