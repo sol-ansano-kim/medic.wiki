@@ -39,6 +39,7 @@ import medic
 karteを取得
 ```python
 manager = medic.PluginManager()
+# manager.karte(<karte nane>)
 karte_all = manager.karte("All")
 ```
 
@@ -47,9 +48,9 @@ visitorの作成
 visitor = medic.Visitor()
 ```
 
-karteをテストする
+karte毎テストする
 ```python
-visitor.testAll(karte_all)
+reports = visitor.testAll(karte_all)
 ```
 
 ```python
