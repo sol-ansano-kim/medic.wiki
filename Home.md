@@ -53,8 +53,8 @@ MedicのKarteとTesterは次の環境変数で追加することができます�
 
 ex)
 ```sh
-$ export MEDIC_KARTE_PATH =$MEDIC_KARTE_PATH:/User/MEDICUSR/medic/release/plugins/2018/Karte
-$ export MEDIC_TESTER_PATH =$MEDIC_KARTE_PATH:/User/MEDICUSR/medic/release/plugins/2018/Tester
+$ export MEDIC_KARTE_PATH=$MEDIC_KARTE_PATH:/User/MEDICUSR/medic/release/plugins/2018/Karte
+$ export MEDIC_TESTER_PATH=$MEDIC_TESTER_PATH:/User/MEDICUSR/medic/release/plugins/2018/Tester
 ```
 
 
