@@ -64,13 +64,13 @@ $ export MEDIC_TESTER_PATH=$MEDIC_TESTER_PATH:/User/MEDICUSR/medic/release/plugi
 # Usage
 
 
-## UIを使用する場合
+## UIを使用
 ```python
 import medicUI
 medicUI.Show()
 ```
 
-## medicはUI無しで使用できます。
+## medic単体で使用
 
 ```python
 import medic
