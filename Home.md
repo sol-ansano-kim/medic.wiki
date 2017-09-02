@@ -43,17 +43,20 @@ karte_all = manager.karte("All")
 ```
 
 visitorの作成
+```python
 visitor = medic.Visitor()
+```
+
+karteをテストする
+```python
 visitor.testAll(karte_all)
-reports = visitor.reportAll()
+```
 
-visitor = medic.Visitor()
-
-for tester_name in manager.testerNames():
-    tester = manager.tester(tester_name)
-    if karte_all.hasTester(tester):
-        visitor.test(karte_all, tester)
-reports = visitor.reportAll()
+```python
+#tester = manager.tester(<tester name>)
+tester = manager.tester("HasLayer")
+visitor.test(karte_all, tester)
+reports = visitor.report(tester)
 ```
 
 
