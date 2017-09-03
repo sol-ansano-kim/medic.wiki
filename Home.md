@@ -111,9 +111,47 @@ reports = visitor.reportAll()
 
 # Custom Plugin
 
+## Custom Tester(c++)
+
+Custom Testerを作成する時は"medic/pluginapi.h"をincludeし、MdTesterを継承したクラスを作成します。
+またclassのinstance返すCreate()を用意します。
+
+```c++
+#include "medic/pluginapi.h"
+
+class CustomTester : public MdTester
+{
+    std::string Name();
+    std::string Description();
+    bool Match(MdNode *node);
+    MdReport *test(MdNode *node);
+};
+
+MEDIC_PLUGIN_API MdTester *Create()
+{
+    return new CustomTester();
+}
+```
+
+また、TesterによるFixを可能にする場合は以下のmethodを再定義します。
+
+```c++
+...
+    bool IsFixable();
+    bool fix(MdReport *report, MdParamContainer *params);
+...
+```
+
+fixする際Parameterを渡す場合はGetParametersを定義します。
+```c++
+...
+    MdParamContainer *GetParameters();
+...
+```
+
 ## Custom Tester(python)
 
-Testerクラスは medic.PyTesterを継承する必要があります。またclassのinstance返すCreate() functionを用意します。
+Custom TesterはPyTesterを継承する必要があります。またclassのinstance返すCreate()を用意します。
 
 ```python
 import medic
@@ -147,20 +185,12 @@ PyTesterを継承したクラスは以下のfunctionを再定義する必要が�
         return medic.PyReport(node)
 ```
 
-また、TesterによるFixを可能にする場合は以下のfunctionを再定義します。
+また、TesterによるFixを可能にする場合は以下のmethodを再定義します。
 
 * (bool) IsFixable()
 * (bool) fix(PyReport, ParamContainer)
 
-fixする時のParameterContainerを渡す場合はGetParametersを定義します。
+fixする際Parameterを渡す場合はGetParametersを定義します。
 * (ParamContainer) GetParameters()
-
-
-## Custom Tester(c++)
-
-
-
-
-
 
 ***
