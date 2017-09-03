@@ -154,7 +154,8 @@ MEDIC_PLUGIN_API MdTester *Create()
 ...
 ```
 
-fixする際Parameterを渡す場合はGetParametersをoverrideします。
+
+fix用のparamterContainerを定義する場合はGetParametersメソッドをoverrideします。
 ```c++
 ...
     MdParamContainer *GetParameters();
@@ -163,7 +164,7 @@ fixする際Parameterを渡す場合はGetParametersをoverrideします。
 
 ## Custom Tester(python)
 
-Custom TesterはPyTesterを継承する必要があります。またclassのinstance返すCreate()を用意します。
+Custom TesterはPyTesterを継承する必要があります。またclassのinstanceを返すCreate()を用意します。
 
 ```python
 import medic
@@ -202,7 +203,7 @@ PyTesterを継承したクラスは以下のmethodをoverrideする必要があ�
 * (bool) IsFixable()
 * (bool) fix(PyReport, ParamContainer)
 
-fixする際Parameterを渡す場合はGetParametersをoverrideします。
+fix用のparamterContainerを定義する場合はGetParametersメソッドをoverrideします。
 * (ParamContainer) GetParameters()
 
 ***
