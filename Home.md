@@ -113,21 +113,27 @@ reports = visitor.reportAll()
 
 ## Custom Tester(python)
 
-Testerクラスは medic.PyTesterを継承する必要があります。
+Testerクラスは medic.PyTesterを継承する必要があります。またclassのinstance返すCreate() fuctionを用意します。
+
 ```python
 import medic
 
 class CustomTester(medic.PyTester):
     def __init__(self):
         super(CustomTester, self).__init__()
+
+def Create():
+    return CustomTester()
+
 ```
 
 PyTesterを継承したクラスは以下のfunctionを再定義する必要があります。
 
-(str) Name()
-(str) Description()
-(bool) Match(PyNode)
-(PyReport) test(PyNode)
+* (str) Name()
+* (str) Description()
+* (bool) Match(PyNode)
+* (PyReport) test(PyNode)
+
 ```python
     def Name(self):
         return "CustomTester"
@@ -141,11 +147,17 @@ PyTesterを継承したクラスは以下のfunctionを再定義する必要が�
 ```
 
 また、TesterによるFixを可能にする場合は以下のfunctionを再定義します。
-(bool) IsFixable()
-(bool) fix(PyReport, ParamContainer)
+
+* (bool) IsFixable()
+* (bool) fix(PyReport, ParamContainer)
 
 fixする時のParameterContainerを渡す場合はGetParametersを定義します。
-(ParamContainer) GetParameters()
+* (ParamContainer) GetParameters()
+
+
+## Custom Tester(c++)
+
+
 
 
 ***
