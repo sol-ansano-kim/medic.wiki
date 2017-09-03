@@ -145,7 +145,7 @@ MEDIC_PLUGIN_API MdTester *Create()
 }
 ```
 
-また、TesterによるFixを可能にする場合は以下のmethodをoverrideします。
+TesterによるFixを可能にする場合はIsFixableとfixメソッドをoverrideします。
 
 ```c++
 ...
