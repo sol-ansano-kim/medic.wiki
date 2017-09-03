@@ -1,5 +1,11 @@
 Welcome to the medic wiki!
 
+Contents
+
+* [How to build](https://github.com/sol-ansano-kim/medic/wiki#building)
+* [Environment Setting](https://github.com/sol-ansano-kim/medic/wiki#environment)
+* [How to use medic](https://github.com/sol-ansano-kim/medic/wiki#usage)
+* [Write custom plugin](https://github.com/sol-ansano-kim/medic/wiki#custom-plugin)
 
 ***
 
