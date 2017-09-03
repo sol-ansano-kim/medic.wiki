@@ -145,7 +145,7 @@ MEDIC_PLUGIN_API MdTester *Create()
 }
 ```
 
-また、TesterによるFixを可能にする場合は以下のmethodを再定義します。
+また、TesterによるFixを可能にする場合は以下のmethodをoverrideします。
 
 ```c++
 ...
@@ -154,7 +154,7 @@ MEDIC_PLUGIN_API MdTester *Create()
 ...
 ```
 
-fixする際Parameterを渡す場合はGetParametersを定義します。
+fixする際Parameterを渡す場合はGetParametersをoverrideします。
 ```c++
 ...
     MdParamContainer *GetParameters();
@@ -178,7 +178,7 @@ def Create():
 
 ```
 
-PyTesterを継承したクラスは以下のfunctionを再定義する必要があります。
+PyTesterを継承したクラスは以下のfunctionをoverrideする必要があります。
 
 * (str) Name()
 * (str) Description()
@@ -197,12 +197,12 @@ PyTesterを継承したクラスは以下のfunctionを再定義する必要が�
         return medic.PyReport(node)
 ```
 
-また、TesterによるFixを可能にする場合は以下のmethodを再定義します。
+また、TesterによるFixを可能にする場合は以下のmethodをoverrideします。
 
 * (bool) IsFixable()
 * (bool) fix(PyReport, ParamContainer)
 
-fixする際Parameterを渡す場合はGetParametersを定義します。
+fixする際Parameterを渡す場合はGetParametersをoverrideします。
 * (ParamContainer) GetParameters()
 
 ***
