@@ -113,10 +113,11 @@ reports = visitor.reportAll()
 
 ## Custom Tester(python)
 
-Testerクラスは medic.PyTesterを継承する必要があります。またclassのinstance返すCreate() fuctionを用意します。
+Testerクラスは medic.PyTesterを継承する必要があります。またclassのinstance返すCreate() functionを用意します。
 
 ```python
 import medic
+from Maya import OpenMaya
 
 class CustomTester(medic.PyTester):
     def __init__(self):
@@ -156,6 +157,8 @@ fixする時のParameterContainerを渡す場合はGetParametersを定義しま�
 
 
 ## Custom Tester(c++)
+
+
 
 
 
