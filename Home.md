@@ -111,6 +111,12 @@ reports = visitor.reportAll()
 
 # Custom Plugin
 
+Custom Pluginをbuildするにはpluginのdirectoryを'plugin-path'で渡します。
+
+```sh
+$ scons plugin-path="../myPluginDir"
+```
+
 ## Custom Tester(c++)
 
 Custom Testerを作成する時は"medic/pluginapi.h"をincludeし、MdTesterを継承したクラスを作成します。
