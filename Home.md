@@ -114,7 +114,7 @@ reports = visitor.reportAll()
 Custom Pluginをbuildするにはpluginのdirectoryを'plugin-path'で渡します。
 
 ```sh
-$ scons plugin-path="../myPluginDir"
+$ scons plugin-path=myPluginDir
 ```
 
 ## Custom Tester(c++)
