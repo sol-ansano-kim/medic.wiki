@@ -178,7 +178,7 @@ def Create():
 
 ```
 
-PyTesterを継承したクラスは以下のfunctionをoverrideする必要があります。
+PyTesterを継承したクラスは以下のmethodをoverrideする必要があります。
 
 * (str) Name()
 * (str) Description()
