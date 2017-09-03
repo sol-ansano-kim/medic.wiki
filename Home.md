@@ -111,6 +111,41 @@ reports = visitor.reportAll()
 
 # Custom Plugin
 
+## Custom Tester(python)
+
+Testerクラスは medic.PyTesterを継承する必要があります。
+```python
+import medic
+
+class CustomTester(medic.PyTester):
+    def __init__(self):
+        super(CustomTester, self).__init__()
+```
+
+PyTesterを継承したクラスは以下のfunctionを再定義する必要があります。
+
+(str) Name()
+(str) Description()
+(bool) Match(PyNode)
+(PyReport) test(PyNode)
+```python
+    def Name(self):
+        return "CustomTester"
+    def Description(self):
+        return "A Custom Tester"
+    def Match(self, node):
+        return node.object().hasFn(OpenMaya.MFn.kDagNode)
+    def tester(self, node):
+        #return None
+        return medic.PyReport(node)
+```
+
+また、TesterによるFixを可能にする場合は以下のfunctionを再定義します。
+(bool) IsFixable()
+(bool) fix(PyReport, ParamContainer)
+
+fixする時のParameterContainerを渡す場合はGetParametersを定義します。
+(ParamContainer) GetParameters()
 
 
 ***
