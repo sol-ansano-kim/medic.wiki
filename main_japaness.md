@@ -16,7 +16,7 @@ windows : C:/Users/<User名>/Documents/Maya/<Mayaバージョン>/modules
 
 osx : ~/Library/Preferences/Autodesk/maya/<Mayaバージョン>/modules
 
-linux : ~maya/<Mayaバージョン>/modules
+linux : ~/maya/<Mayaバージョン>/modules
 
 3. Mayaの中で以下のコマンドを実行します。(もっと詳しい使い方は[使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#使用例)を参照してください)
 
