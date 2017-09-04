@@ -4,6 +4,7 @@
 * [ビルド](https://github.com/sol-ansano-kim/medic/wiki/Japaness#building)
 * [環境設定](https://github.com/sol-ansano-kim/medic/wiki/Japaness#environment)
 * [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#usage)
+* [Karteを作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness/#karte)
 * [Custom Pluginの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-plugin)
 
 ***
@@ -110,6 +111,22 @@ visitor.testAll(karte_all)
 reports = visitor.reportAll()
 ```
 
+
+***
+
+# Karteを作成
+
+Karteはpythonのdictionaryのstyleで書きます。
+
+```python
+{
+    "Name": "All",
+    "Description": "All testers",
+    "Testers": ["*"],
+}
+```
+
+Testerのリストはtesterの名前もしくは[wildcard pattern matching](http://www.linfo.org/wildcard.html)で記入します。
 
 
 ***
