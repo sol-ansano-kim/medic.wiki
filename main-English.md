@@ -10,7 +10,7 @@ Also, Medic can be used as a [Pyblish](http://pyblish.com) plugin ([medicToPybli
 
 # Usage
 
-1. [Download](https://github.com/sol-ansano-kim/medic/releases) the package and extract it.　(Please refer to the [wiki](https://github.com/sol-ansano-kim/medic/wiki#building) if you build it yourself or there is no package)
+1. [Download](https://github.com/sol-ansano-kim/medic/releases) the package and extract it.　(Please refer to the [building](https://github.com/sol-ansano-kim/medic/wiki#building) if you build it yourself or there is no package)
 2. Copy the unzipped contents to a module directory or add the directory path to the environment variable MAYA_MODULE_PATH
 
    Module directory path
@@ -28,4 +28,4 @@ medicUi.Show()
 ```
 
 4. To create a new checklist(Karte), see [Karte](https://github.com/sol-ansano-kim/medic/wiki#karte).
-5. To write a new check plugin(Tester), see [Tester](https://github.com/sol-ansano-kim/medic/wiki#custom-tester).
+5. To write a new check plugin(Tester), see [Custom Tester](https://github.com/sol-ansano-kim/medic/wiki#custom-tester).
