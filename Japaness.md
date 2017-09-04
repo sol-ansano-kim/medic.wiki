@@ -126,7 +126,7 @@ Karteはpythonのdictionaryのstyleで書き、拡張子karteのファイルと�
 }
 ```
 
-Testerのリストはtesterの名前もしくは[wildcard pattern matching](http://www.linfo.org/wildcard.html)で記入できます。
+'Testers'にはtester名を直接もしくは、[wildcard pattern matching](http://www.linfo.org/wildcard.html)で記入できます。
 
 ex) ["FaceAssigned", "HasLayer", "Non*"]
 
@@ -136,7 +136,7 @@ ex) ["FaceAssigned", "HasLayer", "Non*"]
 
 # Custom Tester
 
-Custom Pluginをbuildするにはpluginのdirectoryを'plugin-path'で渡します。
+Custom Pluginをビルドするにはpluginのdirectoryを'plugin-path'で渡します。
 
 ```sh
 $ scons plugin-path=myPluginDir
@@ -164,8 +164,8 @@ MEDIC_PLUGIN_API MdTester *Create()
 }
 ```
 
-Name(), Description()はTesterの名前と説明を定義します。
-Match()はノードがチェックの対象かどうかを判断します。
+Name(), Description()はTesterの名前と説明を定義します。  
+Match()はノードがチェックの対象かどうかを判断します。  
 test()はチェックを行い、問題が見つかった場合はMdReportを、じゃない場合nullptrを返します。
 
 TesterによるFixを可能にする場合はIsFixableとfixメソッドをoverrideします。
@@ -202,7 +202,7 @@ def Create():
 
 ```
 
-PyTesterを継承したクラスは以下のmethodをoverrideする必要があります。
+PyTesterを継承したクラスは以下のメソッドをoverrideする必要があります。
 
 Name(), Description()はTesterの名前と説明を定義します。
 Match()はノードがチェックの対象かどうかを判断します。
@@ -225,7 +225,7 @@ test()はチェックを行い、問題が見つかった場合はPyReportを、
         return medic.PyReport(node)
 ```
 
-また、TesterによるFixを可能にする場合は以下のmethodをoverrideします。
+またTesterによるFixを可能にする場合は以下のメソッドをoverrideします。
 
 * (bool) IsFixable()
 * (bool) fix(PyReport, ParamContainer)
