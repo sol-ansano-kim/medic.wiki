@@ -5,7 +5,7 @@
 * [環境設定](https://github.com/sol-ansano-kim/medic/wiki/Japaness#environment)
 * [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#usage)
 * [Karteを作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#karte)
-* [Custom Testerの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-plugin)
+* [Custom Testerの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-tester)
 
 ***
 
@@ -133,7 +133,7 @@ ex) ["FaceAssigned", "HasLayer", "Non*"]
 
 ***
 
-# Custom Testerの作成
+# Custom Tester
 
 Custom Pluginをbuildするにはpluginのdirectoryを'plugin-path'で渡します。
 
