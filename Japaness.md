@@ -116,7 +116,7 @@ reports = visitor.reportAll()
 
 # Karte
 
-Karteはpythonのdictionaryのstyleで書きます。
+Karteはpythonのdictionaryのstyleで書き、.karteファイルとして保存します。
 
 ```python
 {
@@ -129,6 +129,7 @@ Karteはpythonのdictionaryのstyleで書きます。
 Testerのリストはtesterの名前もしくは[wildcard pattern matching](http://www.linfo.org/wildcard.html)で記入できます。
 
 ex) ["FaceAssigned", "HasLayer", "Non*"]
+
 
 
 ***
