@@ -17,4 +17,4 @@ medicUi.Show()
 ```
 
 4. チェックリストを新しく作成する場合は[Karteの書き方](https://github.com/sol-ansano-kim/medic/wiki/Japaness#karte)を参照してください。
-5. 新しいチェック項目を増やす場合は[Testerの書き方](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-testerの作成)を参照してください。
+5. 新しいチェック項目を増やす場合は[Testerの書き方](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-tester)を参照してください。
