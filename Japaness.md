@@ -71,7 +71,7 @@ $ export MEDIC_TESTER_PATH=$MEDIC_TESTER_PATH:/User/MEDICUSR/medic/release/plugi
 # 使用例
 
 
-## UIを使用
+## UIを起動
 ```python
 import medicUI
 medicUI.Show()
