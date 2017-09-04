@@ -61,7 +61,7 @@ $ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSR/medic/release/py/2018
 ```
 
 ### Plugins
-Set plug-ins search paths. "MEDIC_KARTE_PATH", "MEDIC_TESTER_PATH"
+Set plug-ins search paths. MEDIC_KARTE_PATH, MEDIC_TESTER_PATH
 
 ex)
 ```sh
