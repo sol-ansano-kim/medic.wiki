@@ -126,7 +126,7 @@ Karteはpythonのdictionaryのstyleで書き、拡張子karteのファイルと�
 }
 ```
 
-'Testers'にはtester名を直接もしくは、[wildcard pattern matching](http://www.linfo.org/wildcard.html)で記入できます。
+'Testers'にはtester名を直接もしくは、wildcard patternで記入できます。
 
 ex) ["FaceAssigned", "HasLayer", "Non*"]
 
