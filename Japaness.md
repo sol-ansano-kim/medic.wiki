@@ -144,6 +144,10 @@ MEDIC_PLUGIN_API MdTester *Create()
 }
 ```
 
+Name(), Description()はTesterの名前と説明を定義します。
+Match()はノードがチェックの対象かどうかを判断します。
+test()はチェックを行い、問題が見つかった場合はMdReportを、じゃない場合nullptrを返します。
+
 TesterによるFixを可能にする場合はIsFixableとfixメソッドをoverrideします。
 
 ```c++
@@ -179,6 +183,10 @@ def Create():
 ```
 
 PyTesterを継承したクラスは以下のmethodをoverrideする必要があります。
+
+Name(), Description()はTesterの名前と説明を定義します。
+Match()はノードがチェックの対象かどうかを判断します。
+test()はチェックを行い、問題が見つかった場合はPyReportを、じゃない場合Noneを返します。
 
 * (str) Name()
 * (str) Description()
