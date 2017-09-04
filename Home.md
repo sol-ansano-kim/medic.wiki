@@ -30,7 +30,7 @@ $ scons with-maya=[Version or Maya install directory]
 # Environment
 
 ## using pre-built package
-Add extracted package directory to MAYA_MODULE_PATH
+Add the extracted package directory to MAYA_MODULE_PATH
 
 ex)
 ```sh
@@ -128,7 +128,7 @@ $ scons plugin-path=myPluginDir
 
 ## Custom Tester(c++)
 
-Include "medic/pluginapi.h", and inherit the MdTester class.
+Include "medic/pluginapi.h" and inherit the MdTester class.
 And return an instance of the custom tester class by Create().
 
 ```c++
@@ -147,6 +147,7 @@ MEDIC_PLUGIN_API MdTester *Create()
     return new CustomTester();
 }
 ```
+
 Name() and Description() each specify a name and description.
 Match() judges whether the node is subject to test.
 test() is a function to check, returns MdReport if there is a problem, nullptr otherwise.
