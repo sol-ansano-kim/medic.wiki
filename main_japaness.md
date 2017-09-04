@@ -5,12 +5,12 @@ MedicはOpenSourceのデータチェックツールです（for Autodesk Maya)�
 - 動画 - 
 
 
-また[pyblish](http://pyblish.com)のpluginとして使う場合は,[medicToPyblish](https://github.com/sol-ansano-kim/medicToPyblish)を参照してください。
+また[pyblish](http://pyblish.com)のpluginとして使う場合は、[medicToPyblish](https://github.com/sol-ansano-kim/medicToPyblish)を参照してください。
 
 # Usage
 
 1. [パッケージ](https://github.com/sol-ansano-kim/medic/releases)をダウンロード・解凍します。(パッケージがないなどでmedicをビルドする場合は[Medic Wiki](https://github.com/sol-ansano-kim/medic/wiki/Japaness#ビルド)を参照してください)
-2. 解凍したフォルダの中身をmodule pathフォルダにコピーするか、MAYA_MODULE_PATHにフォルダのパスを追加します。
+2. 解凍したフォルダの中身をmodule pathフォルダにコピーするか、環境変数MAYA_MODULE_PATHにフォルダのパスを追加します。
 
    Moduleフォルダ
 
