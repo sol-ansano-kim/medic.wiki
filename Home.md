@@ -119,7 +119,7 @@ reports = visitor.reportAll()
 
 # Karte
 
-Write Karte in style of python's dictionary, and save the file as a (karte name).karte
+Write Karte in style of python's dictionary, and save as '.karte' extension file.
 
 ```python
 {
