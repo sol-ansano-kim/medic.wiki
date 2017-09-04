@@ -1,6 +1,6 @@
 # Medic
 
-MedicはOpenSourceのMayaデータチェックツールです。
+MedicはOpenSourceのデータチェックツールです。（for Autodesk Maya）
 karteファイルを作成しcustomのチェックリストを定義することも、またc++もしくはpythonのpluginを追加しチェック項目を増やすこともできます。
 
 - 動画 - 
