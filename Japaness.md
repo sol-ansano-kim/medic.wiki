@@ -1,10 +1,10 @@
 
 目次
 
-* [ビルド](https://github.com/sol-ansano-kim/medic/wiki#building)
-* [環境設定](https://github.com/sol-ansano-kim/medic/wiki#environment)
-* [medicの使用](https://github.com/sol-ansano-kim/medic/wiki#usage)
-* [Custom Pluginの書き方](https://github.com/sol-ansano-kim/medic/wiki#custom-plugin)
+* [ビルド](https://github.com/sol-ansano-kim/medic/wiki/Japaness#building)
+* [環境設定](https://github.com/sol-ansano-kim/medic/wiki/Japaness#environment)
+* [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#usage)
+* [Custom Pluginの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-plugin)
 
 ***
 
@@ -12,21 +12,21 @@
 * Required:
 [SCons](http://www.scons.org)
 
-* Clone the Medic repository and submodules.
+* Medicのrepositoryとそのsubmoduleをcloneします。
 ```sh
 $ git clone https://github.com/sol-ansano-kim/medic
 $ cd medic
 $ git submodule update --init
 ```
 
-* Run the scons command.
+* ビルドコマンドを実行します。
 ```sh
 $ scons with-maya=[Version or Maya install directory]
 ```
 
 ***
 
-# Environment
+# 環境
 
 ## Pacakgeを使用する場合
 
@@ -36,7 +36,7 @@ ex)
 ```sh
 $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ```
-## manual設定
+## マニュアル設定
 
 ### lib
 windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加
@@ -68,7 +68,7 @@ $ export MEDIC_TESTER_PATH=$MEDIC_TESTER_PATH:/User/MEDICUSR/medic/release/plugi
 
 ***
 
-# Usage
+# 使用例
 
 
 ## UIを使用
@@ -114,7 +114,7 @@ reports = visitor.reportAll()
 
 ***
 
-# Custom Plugin
+# Custom Pluginの作成
 
 Custom Pluginをbuildするにはpluginのdirectoryを'plugin-path'で渡します。
 
