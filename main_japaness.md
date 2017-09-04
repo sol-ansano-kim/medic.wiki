@@ -7,7 +7,7 @@ MedicはOpenSourceのデータチェックツールです（for Autodesk Maya)�
 
 # Usage
 
-1. パッケージをダウンロード・解凍します。(パッケージがないなどmedicをビルドする場合は[Medic Wiki](https://github.com/sol-ansano-kim/medic/wiki/Japaness#ビルド)を参照してください)
+1. [パッケージ](https://github.com/sol-ansano-kim/medic/releases)をダウンロード・解凍します。(パッケージがないなどmedicをビルドする場合は[Medic Wiki](https://github.com/sol-ansano-kim/medic/wiki/Japaness#ビルド)を参照してください)
 2. 解凍したフォルダの中身を....にコピーするか、MAYA_MODULE_PATHにフォルダのパスを追加します。
 3. Mayaの中で以下のコマンドを実行します。(もっと詳しい使い方は[使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#使用例)を参照してください)
 
