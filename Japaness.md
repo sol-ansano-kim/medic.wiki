@@ -13,7 +13,7 @@
 * Required:
 [SCons](http://www.scons.org)
 
-* Medicのrepositoryとそのsubmoduleをcloneします。
+* Medicのrepositoryとそのsubmoduleをclone・更新します。
 ```sh
 $ git clone https://github.com/sol-ansano-kim/medic
 $ cd medic
@@ -40,7 +40,7 @@ $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ## マニュアル設定
 
 ### lib
-windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加
+windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加します。
 
 ex)
 ```sh
@@ -48,7 +48,7 @@ $ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSR/medic/release/lib/2
 ```
 
 ### python
-PYTHONPATHに "py/[MAYAVERSION]"を設定
+PYTHONPATHに "py/[MAYAVERSION]"を設定します。
 
 ex)
 ```sh
