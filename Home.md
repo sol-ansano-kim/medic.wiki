@@ -29,18 +29,22 @@ $ scons with-maya=[Version or Maya install directory]
 
 # Environment
 
-## Pacakgeを使用する場合
-
-MAYA_MODULE_PATHにpackageのdirectoryを追加
+## using pre-built package
+Add extracted package directory to MAYA_MODULE_PATH
 
 ex)
 ```sh
 $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ```
-## manual設定
+## setup manually
 
 ### lib
-windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加
+Add "lib/[MAYAVERSION]" to lib path.
+
+Windows : %PATH%
+linux : LD_LIBRARY_PATH
+osx : DYLD_LIBRARY_PATH
+
 
 ex)
 ```sh
@@ -48,7 +52,7 @@ $ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSR/medic/release/lib/2
 ```
 
 ### python
-PYTHONPATHに "py/[MAYAVERSION]"を設定
+Add "py/[MAYAVERSION]" to python path.
 
 ex)
 ```sh
@@ -56,8 +60,7 @@ $ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSR/medic/release/py/2018
 ```
 
 ### Plugins
-
-MedicのKarteとTesterは次の環境変数で追加することができます。"MEDIC_KARTE_PATH", "MEDIC_TESTER_PATH"
+Set plug-ins search paths. "MEDIC_KARTE_PATH", "MEDIC_TESTER_PATH"
 
 ex)
 ```sh
@@ -72,31 +75,31 @@ $ export MEDIC_TESTER_PATH=$MEDIC_TESTER_PATH:/User/MEDICUSR/medic/release/plugi
 # Usage
 
 
-## UIを使用
+## Using medic GUI
 ```python
 import medicUI
 medicUI.Show()
 ```
 
-## medic単体で使用
+## Using medic module.
 
 ```python
 import medic
 ```
 
-karteを取得
+Get a karte.
 ```python
 manager = medic.PluginManager()
 # manager.karte(<karte nane>)
 karte_all = manager.karte("All")
 ```
 
-visitorの作成
+Create a Visitor.
 ```python
 visitor = medic.Visitor()
 ```
 
-testerを取得しテストする
+Check single 'Tester'
 ```python
 #tester = manager.tester(<tester name>)
 tester = manager.tester("HasLayer")
@@ -105,7 +108,7 @@ reports = visitor.report(tester)
 ```
 
 
-karte毎テストする
+Check every 'Tester' of 'Karte'
 ```python
 visitor.testAll(karte_all)
 reports = visitor.reportAll()
@@ -117,7 +120,7 @@ reports = visitor.reportAll()
 
 # Custom Plugin
 
-Custom Pluginをbuildするにはpluginのdirectoryを'plugin-path'で渡します。
+Pass the custom plugin directory to 'plugin-path' when you build with scons.
 
 ```sh
 $ scons plugin-path=myPluginDir
@@ -125,8 +128,8 @@ $ scons plugin-path=myPluginDir
 
 ## Custom Tester(c++)
 
-Custom Testerを作成する時は"medic/pluginapi.h"をincludeし、MdTesterを継承したクラスを作成します。
-またclassのinstance返すCreate()を用意します。
+Include "medic/pluginapi.h", and inherit the MdTester class.
+And return an instance of the custom tester class by Create().
 
 ```c++
 #include "medic/pluginapi.h"
@@ -144,8 +147,12 @@ MEDIC_PLUGIN_API MdTester *Create()
     return new CustomTester();
 }
 ```
+Name() and Description() each specify a name and description.
+Match() judges whether the node is subject to test.
+test() is a function to check, returns MdReport if there is a problem, nullptr otherwise.
 
-TesterによるFixを可能にする場合はIsFixableとfixメソッドをoverrideします。
+
+Override IsFixable() and fix(), if you enable fixing by Tester.
 
 ```c++
 ...
@@ -153,9 +160,9 @@ TesterによるFixを可能にする場合はIsFixableとfixメソッドをoverr
     bool fix(MdReport *report, MdParamContainer *params);
 ...
 ```
+fix() returns true if fixing is successful.
 
-
-fix用のparamterContainerを定義する場合はGetParametersメソッドをoverrideします。
+When defining parameters passed to fix(), override GetParameters().
 ```c++
 ...
     MdParamContainer *GetParameters();
@@ -164,7 +171,7 @@ fix用のparamterContainerを定義する場合はGetParametersメソッドをov
 
 ## Custom Tester(python)
 
-Custom TesterはPyTesterを継承する必要があります。またclassのinstanceを返すCreate()を用意します。
+Inherit the PyTester class, and return an instance of the custom tester class by Create().
 
 ```python
 import medic
@@ -179,7 +186,10 @@ def Create():
 
 ```
 
-PyTesterを継承したクラスは以下のmethodをoverrideする必要があります。
+Name() and Description() each specify a name and description.
+Match() judges whether the node is subject to test.
+test() is a function to check, returns PyReport if there is a problem, None otherwise.
+
 
 * (str) Name()
 * (str) Description()
@@ -198,12 +208,12 @@ PyTesterを継承したクラスは以下のmethodをoverrideする必要があ�
         return medic.PyReport(node)
 ```
 
-また、TesterによるFixを可能にする場合は以下のmethodをoverrideします。
+Override IsFixable() and fix(), if you enable fixing by Tester.
 
 * (bool) IsFixable()
 * (bool) fix(PyReport, ParamContainer)
 
-fix用のparamterContainerを定義する場合はGetParametersメソッドをoverrideします。
+When defining parameters passed to fix(), override GetParameters().
 * (ParamContainer) GetParameters()
 
 ***
