@@ -2,7 +2,7 @@
 
 Medic is an open source data check tool for Autodesk Maya. You can add a Karte file to define a new checklist, or create a check plugin (Tester) with C ++ or Python.
 
-![Medic](https://github.com/sol-ansano-kim/medic/wiki/images/test.png) 
+![](https://github.com/sol-ansano-kim/medic/wiki/images/medic.png)
 [demo movie](https://youtu.be/FjWmc0GHiL8)
 
 Also, Medic can be used as a [Pyblish](http://pyblish.com) plugin ([medicToPyblish](https://github.com/sol-ansano-kim/medicToPyblish))
