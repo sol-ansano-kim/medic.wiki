@@ -14,7 +14,7 @@ Contents
 * Required:
 [SCons](http://www.scons.org)
 
-* Clone the Medic repository and submodules.
+* Clone the Medic repository and update submodules.
 ```sh
 $ git clone https://github.com/sol-ansano-kim/medic
 $ cd medic
@@ -30,23 +30,21 @@ $ scons with-maya=[Version or Maya install directory]
 
 # Environment
 
-## using pre-built package
+## Using pre-built package
 Add the extracted package directory to MAYA_MODULE_PATH
 
 ex)
 ```sh
 $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ```
-## setup manually
+## Setup manually
 
-### lib
+### Libs
 Add "lib/[MAYAVERSION]" to lib path.
 
-Windows : %PATH%
-
-linux : LD_LIBRARY_PATH
-
-osx : DYLD_LIBRARY_PATH
+Windows : %PATH%  
+linux : LD_LIBRARY_PATH  
+osx : DYLD_LIBRARY_PATH   
 
 
 ex)
@@ -54,8 +52,8 @@ ex)
 $ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSR/medic/release/lib/2018
 ```
 
-### python
-Add "py/[MAYAVERSION]" to python path.
+### Python
+Add "py/[MAYAVERSION]" to PYTHONPATH.
 
 ex)
 ```sh
