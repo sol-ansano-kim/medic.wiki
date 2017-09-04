@@ -5,7 +5,7 @@ Contents
 * [How to build](https://github.com/sol-ansano-kim/medic/wiki#building)
 * [Environment Setting](https://github.com/sol-ansano-kim/medic/wiki#environment)
 * [How to use medic](https://github.com/sol-ansano-kim/medic/wiki#usage)
-* [Writing a Karte](https://github.com/sol-ansano-kim/medic/wiki/Home/_edit#karte)
+* [Writing a Karte](https://github.com/sol-ansano-kim/medic/wiki#karte)
 * [Writing a custom Tester](https://github.com/sol-ansano-kim/medic/wiki#custom-tester)
 
 ***
@@ -119,7 +119,7 @@ reports = visitor.reportAll()
 
 # Karte
 
-Write Karte in style of python's dictionary.
+Write Karte in style of python's dictionary, and save the file as a <name>.karte
 
 ```python
 {
