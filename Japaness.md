@@ -1,8 +1,8 @@
 
 目次
 
-* [ビルド](https://github.com/sol-ansano-kim/medic/wiki/Japaness#building)
-* [環境設定](https://github.com/sol-ansano-kim/medic/wiki/Japaness#environment)
+* [ビルド](https://github.com/sol-ansano-kim/medic/wiki/Japaness#ビルド)
+* [環境設定](https://github.com/sol-ansano-kim/medic/wiki/Japaness#環境設定)
 * [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#使用例)
 * [Karteを作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#karte)
 * [Custom Testerの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-tester)
@@ -27,7 +27,7 @@ $ scons with-maya=[Version or Maya install directory]
 
 ***
 
-# 環境
+# 環境設定
 
 ## Pacakgeを使用する場合
 
