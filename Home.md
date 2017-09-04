@@ -127,7 +127,7 @@ Write Karte in style of python's dictionary, and save as '.karte' extension file
 }
 ```
 
-The list of testers can be entered by tester name or [wildcard pattern matching](http://www.linfo.org/wildcard.html).
+The list of testers can be entered by tester name or wildcard pattern.
 
 ex) ["FaceAssigned", "HasLayer", "Non*"]
 
