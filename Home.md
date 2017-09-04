@@ -144,7 +144,7 @@ Pass the custom plugin directory to 'plugin-path' when you build with scons.
 $ scons plugin-path=myPluginDir
 ```
 
-## Custom Tester(c++)
+## C++ Tester
 
 Include "medic/pluginapi.h" and inherit the MdTester class.
 And return an instance of the custom tester class by Create().
@@ -188,7 +188,7 @@ When defining parameters passed to fix(), override GetParameters().
 ...
 ```
 
-## Custom Tester(python)
+## Python Tester
 
 Inherit the PyTester class, and return an instance of the custom tester class by Create().
 
