@@ -8,7 +8,7 @@
 
 ***
 
-# Building
+# ビルド
 * Required:
 [SCons](http://www.scons.org)
 
