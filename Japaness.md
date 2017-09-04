@@ -116,7 +116,7 @@ reports = visitor.reportAll()
 
 # Karte
 
-Karteはpythonのdictionaryのstyleで書き、.karteファイルとして保存します。
+Karteはpythonのdictionaryのstyleで書き、拡張子karteのファイルとして保存します。
 
 ```python
 {
