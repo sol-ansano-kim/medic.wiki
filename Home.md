@@ -5,7 +5,8 @@ Contents
 * [How to build](https://github.com/sol-ansano-kim/medic/wiki#building)
 * [Environment Setting](https://github.com/sol-ansano-kim/medic/wiki#environment)
 * [How to use medic](https://github.com/sol-ansano-kim/medic/wiki#usage)
-* [Write custom plugin](https://github.com/sol-ansano-kim/medic/wiki#custom-plugin)
+* [Writing a Karte](https://github.com/sol-ansano-kim/medic/wiki/Home/_edit#karte)
+* [Writing a custom Tester](https://github.com/sol-ansano-kim/medic/wiki#custom-tester)
 
 ***
 
@@ -116,11 +117,26 @@ visitor.testAll(karte_all)
 reports = visitor.reportAll()
 ```
 
+# Karte
+
+Write Karte in style of python's dictionary.
+
+```python
+{
+    "Name": "All",
+    "Description": "All testers",
+    "Testers": ["*"],
+}
+```
+
+The list of testers can be entered by tester name or [wildcard pattern matching](http://www.linfo.org/wildcard.html).
+
+ex) ["FaceAssigned", "HasLayer", "Non*"]
 
 
 ***
 
-# Custom Plugin
+# Custom Tester
 
 Pass the custom plugin directory to 'plugin-path' when you build with scons.
 
