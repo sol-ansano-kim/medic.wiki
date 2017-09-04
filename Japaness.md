@@ -5,7 +5,7 @@
 * [環境設定](https://github.com/sol-ansano-kim/medic/wiki/Japaness#environment)
 * [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#usage)
 * [Karteを作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#karte)
-* [Custom Pluginの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-plugin)
+* [Custom Testerの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-plugin)
 
 ***
 
@@ -133,7 +133,7 @@ ex) ["FaceAssigned", "HasLayer", "Non*"]
 
 ***
 
-# Custom Pluginの作成
+# Custom Testerの作成
 
 Custom Pluginをbuildするにはpluginのdirectoryを'plugin-path'で渡します。
 
@@ -141,7 +141,7 @@ Custom Pluginをbuildするにはpluginのdirectoryを'plugin-path'で渡しま�
 $ scons plugin-path=myPluginDir
 ```
 
-## Custom Tester(c++)
+## C++ Tester
 
 Custom Testerを作成する時は"medic/pluginapi.h"をincludeし、MdTesterを継承したクラスを作成します。
 またclassのinstance返すCreate()を用意します。
@@ -184,7 +184,7 @@ fix用のparamterContainerを定義する場合はGetParametersメソッドをov
 ...
 ```
 
-## Custom Tester(python)
+## Python Tester
 
 Custom TesterはPyTesterを継承する必要があります。またclassのinstanceを返すCreate()を用意します。
 
