@@ -3,7 +3,7 @@
 
 * [ビルド](https://github.com/sol-ansano-kim/medic/wiki/Japaness#building)
 * [環境設定](https://github.com/sol-ansano-kim/medic/wiki/Japaness#environment)
-* [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#usage)
+* [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#使用例)
 * [Karteを作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#karte)
 * [Custom Testerの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-tester)
 
