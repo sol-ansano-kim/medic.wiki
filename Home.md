@@ -1,4 +1,4 @@
-Welcome to the medic wiki!（[日本語](https://github.com/sol-ansano-kim/medic/wiki/Japaness)）
+# Welcome to the medic wiki!（[日本語](https://github.com/sol-ansano-kim/medic/wiki/Japaness)）
 
 Contents
 
