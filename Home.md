@@ -233,6 +233,8 @@ To enable the fix of Tester, override IsFixable() and fix().
 * (bool) IsFixable()
 * (bool) fix(PyReport, ParamContainer)
 
+fix() returns true if it fixed successfully.  
+
 To define the parameterContainer for fix(), override GetParameters().
 * (ParamContainer) GetParameters()
 
