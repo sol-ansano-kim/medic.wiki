@@ -27,7 +27,7 @@
     osx : ~/Library/Preferences/Autodesk/maya/<Maya Version>/modules  
     linux : ~/maya/<Maya Version>/modules  
 
-3. Execute the following command in Maya. For details on how to use it, see [Usage](https://github.com/sol-ansano-kim/medic/wiki#usage).
+3. Execute the following command in Maya. For details on the usage, see [Usage](https://github.com/sol-ansano-kim/medic/wiki#usage).
 
 
 ```python
