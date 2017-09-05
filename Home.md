@@ -41,8 +41,9 @@ $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 
 ### Libs
 
+Add lib directory to the environment variable.
 
-| os            | direcory           | environment variable  |
+| os            | directory          | environment variable  |
 | :-----------: |:------------------:| :--------------------:|
 | windows       | bin/[MAYAVERSION]  | PATH                  |
 | linux         | lib/[MAYAVERSION]  |   LD_LIBRARY_PATH     |
