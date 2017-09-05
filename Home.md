@@ -40,11 +40,13 @@ $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ## Setup manually
 
 ### Libs
-Add "lib/[MAYAVERSION]" to lib path.
 
-Windows : %PATH%  
-linux : LD_LIBRARY_PATH  
-osx : DYLD_LIBRARY_PATH   
+
+| os            | direcory           | environment variable  |
+| :-----------: |:------------------:| :--------------------:|
+| windows       | bin/[MAYAVERSION]  | PATH                  |
+| linux         | lib/[MAYAVERSION]  |   LD_LIBRARY_PATH     |
+| osx           | lib/[MAYAVERSION]  |  DYLD_LIBRARY_PATH    |
 
 
 ex)
