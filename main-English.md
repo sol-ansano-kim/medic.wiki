@@ -18,7 +18,7 @@
 <br><br>
 # Usage
 
-1. [Download](https://github.com/sol-ansano-kim/medic/releases) the package and extract it.　(Please refer to the [building](https://github.com/sol-ansano-kim/medic/wiki#building) if you build it yourself or there is no package)
+1. [Download](https://github.com/sol-ansano-kim/medic/releases) the package and extract it.　(Please refer to the [build](https://github.com/sol-ansano-kim/medic/wiki#build) if you build it yourself or there is no package)
 2. Copy the unzipped contents to a module directory or add the directory path to the environment variable MAYA_MODULE_PATH
 
    Module directory path
