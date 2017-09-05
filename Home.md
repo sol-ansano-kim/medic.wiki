@@ -2,7 +2,7 @@
 
 Contents
 
-* [How to build](https://github.com/sol-ansano-kim/medic/wiki#building)
+* [How to build](https://github.com/sol-ansano-kim/medic/wiki#build)
 * [Environment Setting](https://github.com/sol-ansano-kim/medic/wiki#environment)
 * [How to use medic](https://github.com/sol-ansano-kim/medic/wiki#usage)
 * [Writing a Karte](https://github.com/sol-ansano-kim/medic/wiki#karte)
@@ -10,7 +10,7 @@ Contents
 
 ***
 
-# Building
+# Build
 * Required:
 [SCons](http://www.scons.org)
 
@@ -30,10 +30,10 @@ $ scons with-maya=[Version or Maya install directory]
 
 # Environment
 
-## Using pre-built package
+## Use pre-built package
 Add the extracted package directory to MAYA_MODULE_PATH
 
-ex)
+e.g. 
 ```sh
 $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ```
@@ -41,7 +41,7 @@ $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 
 ### Libs
 
-Add lib directory to the environment variable.
+Append the lib directory path to the environment variable.
 
 | os            | directory          | environment variable  |
 | :-----------: |:------------------:| :--------------------:|
@@ -50,7 +50,7 @@ Add lib directory to the environment variable.
 | osx           | lib/[MAYAVERSION]  |  DYLD_LIBRARY_PATH    |
 
 
-ex)
+e.g. 
 ```sh
 $ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSR/medic/release/lib/2018
 ```
@@ -58,7 +58,7 @@ $ export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/User/MEDICUSR/medic/release/lib/2
 ### Python
 Add "py/[MAYAVERSION]" to PYTHONPATH.
 
-ex)
+e.g. 
 ```sh
 $ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSR/medic/release/py/2018
 ```
@@ -66,7 +66,7 @@ $ export PYTHONPATH=$PYTHONPATH:/User/MEDICUSR/medic/release/py/2018
 ### Plugins
 Set plug-ins search paths. MEDIC_KARTE_PATH, MEDIC_TESTER_PATH
 
-ex)
+e.g. 
 ```sh
 $ export MEDIC_KARTE_PATH=$MEDIC_KARTE_PATH:/User/MEDICUSR/medic/release/plugins/2018/Karte
 $ export MEDIC_TESTER_PATH=$MEDIC_TESTER_PATH:/User/MEDICUSR/medic/release/plugins/2018/Tester
@@ -79,13 +79,13 @@ $ export MEDIC_TESTER_PATH=$MEDIC_TESTER_PATH:/User/MEDICUSR/medic/release/plugi
 # Usage
 
 
-## Using medic GUI
+## Launch medic GUI
 ```python
 import medicUI
 medicUI.Show()
 ```
 
-## Using medic module.
+## Use medic module.
 
 ```python
 import medic
@@ -103,7 +103,7 @@ Create a Visitor.
 visitor = medic.Visitor()
 ```
 
-Check single 'Tester'
+Check single Tester
 ```python
 #tester = manager.tester(<tester name>)
 tester = manager.tester("HasLayer")
@@ -112,7 +112,7 @@ reports = visitor.report(tester)
 ```
 
 
-Check every 'Tester' of 'Karte'
+Check all Testers in the Karte.
 ```python
 visitor.testAll(karte_all)
 reports = visitor.reportAll()
@@ -120,7 +120,7 @@ reports = visitor.reportAll()
 
 # Karte
 
-Write Karte in style of python's dictionary, and save as '.karte' extension file.
+Write Karte in python dictionary style, and save as '.karte' extension file.
 
 ```python
 {
@@ -130,9 +130,9 @@ Write Karte in style of python's dictionary, and save as '.karte' extension file
 }
 ```
 
-The list of testers can be entered by tester name or wildcard pattern.
+The list of testers can be set by tester names and wildcards.
 
-ex) ["FaceAssigned", "HasLayer", "Non*"]
+e.g. ["FaceAssigned", "HasLayer", "Non*"]
 
 
 ***
@@ -147,8 +147,8 @@ $ scons plugin-path=myPluginDir
 
 ## C++ Tester
 
-Include "medic/pluginapi.h" and inherit the MdTester class.
-And return an instance of the custom tester class by Create().
+Include "medic/pluginapi.h" and inherit the MdTester class.  
+And define Create() which returns an instance of the custom tester class.
 
 ```c++
 #include "medic/pluginapi.h"
@@ -167,12 +167,12 @@ MEDIC_PLUGIN_API MdTester *Create()
 }
 ```
 
-Name() and Description() each specify a name and description.
-Match() judges whether the node is subject to test.
-test() is a function to check, returns MdReport if there is a problem, nullptr otherwise.
+Name() and Description() define the name and description, respectively.  
+Match() determines whether the node is a test target.  
+test() runs the check and returns MdReport if there was a problem, otherwise returns nullptr.
 
 
-Override IsFixable() and fix(), if you enable fixing by Tester.
+To enable the fix of Tester, override IsFixable() and fix().
 
 ```c++
 ...
@@ -180,9 +180,9 @@ Override IsFixable() and fix(), if you enable fixing by Tester.
     bool fix(MdReport *report, MdParamContainer *params);
 ...
 ```
-fix() returns true if fixing is successful.
+fix() returns true if it fixed successfully.
 
-When defining parameters passed to fix(), override GetParameters().
+To define the parameterContainer for fix(), override GetParameters().
 ```c++
 ...
     MdParamContainer *GetParameters();
@@ -191,7 +191,7 @@ When defining parameters passed to fix(), override GetParameters().
 
 ## Python Tester
 
-Inherit the PyTester class, and return an instance of the custom tester class by Create().
+Inherit the PyTester class, and define Create() which returns an instance of the custom tester class.
 
 ```python
 import medic
@@ -206,9 +206,9 @@ def Create():
 
 ```
 
-Name() and Description() each specify a name and description.
-Match() judges whether the node is subject to test.
-test() is a function to check, returns PyReport if there is a problem, None otherwise.
+Name() and Description() define the name and description, respectively.  
+Match() determines whether the node is a test target.  
+test() runs the check and returns PyReport if there was a problem, otherwise returns None.  
 
 
 * (str) Name()
@@ -228,12 +228,12 @@ test() is a function to check, returns PyReport if there is a problem, None othe
         return medic.PyReport(node)
 ```
 
-Override IsFixable() and fix(), if you enable fixing by Tester.
+To enable the fix of Tester, override IsFixable() and fix().
 
 * (bool) IsFixable()
 * (bool) fix(PyReport, ParamContainer)
 
-When defining parameters passed to fix(), override GetParameters().
+To define the parameterContainer for fix(), override GetParameters().
 * (ParamContainer) GetParameters()
 
 ***
