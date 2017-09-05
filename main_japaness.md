@@ -1,11 +1,20 @@
 # Medic
 
-MedicはOpenSourceのデータチェックツールです（for Autodesk Maya)。karteファイルを作成しcustomのチェックリストを定義することも、またc++もしくはpythonのpluginを追加しチェック項目を増やすこともできます。
+* MedicはOpenSourceのデータチェックツールです（for Autodesk Maya)。karteファイルを作成しcustomのチェックリストを定義することも、またc++もしくはpythonのpluginを追加しチェック項目を増やすこともできます。
 
-- 動画 - 
+<img src="https://github.com/sol-ansano-kim/medic/wiki/images/medic.png" width="480"> 
+<br><br><br>
 
+* デモ  
+<br>
 
-また[pyblish](http://pyblish.com)のpluginとして使う場合は、[medicToPyblish](https://github.com/sol-ansano-kim/medicToPyblish)を参照してください。
+[![Alt text](https://github.com/sol-ansano-kim/medic/wiki/images/medic_youtube.png)](https://youtu.be/FjWmc0GHiL8)
+
+<br>
+
+* また[pyblish](http://pyblish.com)のpluginとして使う場合は、[medicToPyblish](https://github.com/sol-ansano-kim/medicToPyblish)を参照してください。
+
+<br>
 
 # Usage
 
