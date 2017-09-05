@@ -183,7 +183,7 @@ TesterによるFixを可能にする場合はIsFixableとfixメソッドをoverr
     bool fix(MdReport *report, MdParamContainer *params);
 ...
 ```
-
+fixが成功した場合はtrueを返します。
 
 fix用のparamterContainerを定義する場合はGetParametersメソッドをoverrideします。
 ```c++
@@ -236,6 +236,8 @@ test()はチェックを行い、問題が見つかった場合はPyReportを、
 
 * (bool) IsFixable()
 * (bool) fix(PyReport, ParamContainer)
+
+fixが成功した場合はtrueを返します。
 
 fix用のparamterContainerを定義する場合はGetParametersメソッドをoverrideします。
 * (ParamContainer) GetParameters()
