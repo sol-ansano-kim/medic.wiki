@@ -40,7 +40,14 @@ $ export MAYA_MODULE_PATH=$MAYA_MODULE_PATH:/User/MEDICUSR/medicPacakge
 ## マニュアル設定
 
 ### lib
-windowsの場合PATHに、linuxの場合LD_LIBRARY_PATH、osxの場合DYLD_LIBRARY_PATHに　"lib/[MAYAVERSION]"を追加します。
+
+以下のようにlibの環境を設定してください。
+
+| os            | directory          | environment variable  |
+| :-----------: |:------------------:| :--------------------:|
+| windows       | bin/[MAYAVERSION]  | PATH                  |
+| linux         | lib/[MAYAVERSION]  |   LD_LIBRARY_PATH     |
+| osx           | lib/[MAYAVERSION]  |  DYLD_LIBRARY_PATH    |
 
 ex)
 ```sh
