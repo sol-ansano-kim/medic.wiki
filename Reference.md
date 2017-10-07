@@ -34,6 +34,8 @@
 |**MdReport**(_MdNode*_ node, _MObject&_ components)|_None_ **PyReport**(_Node_ node, _MObject_ components)|  |
 |_MdNode*_ **node**()                               |_Node_ **node**()                                     |  |
 |_MObject&_ **components**()                        |_MObject_ **components**() **(MISSING)**              |  |
+|_void_ **addSelection**()                          |_None_ **addSelection**()                             |  |
+|_bool_ **hasComponents**()                         |_bool_ **hasComponents**()                            |  |
 
 
 # Visitor
@@ -55,4 +57,3 @@
 |_Karte_ **karte**(_str_ name) |  |
 |_list_ **testerNames**()      |  |
 |_list_ **karteNames**()       |  |
-
