@@ -21,42 +21,40 @@
 ## Tester
   
 |`MdTester(c++)`<br>`PyTester(python)`||
-|:-------------------------------------------------------------|:---------------------------------------|
+|:----------------------------------------------------------------|:------------------------------------------|
 |_string_ **Name**()<br>_bool_ **Name**()|Return the name of tester|
 |_string_ **Description**()<br>_str_ **Description**()|Return the description of tester|
-|_bool_ **Match**(_MdNode*_ node)<br>_bool_ **Match**(_PyNode_ node)|Determines whether the node is a test target|
-|_bool_ **IsFixable**()<br>_bool_ **IsFixable**()|Return |
-|_MdParamContainer*_ **GetParameters**()<br>_ParamContainer_ **GetParameters**()||
-|_MdReport*_ **test**(_MdNode*_ node)<br>_PyReport_ **test**(_PyNode_ node)||
-|_bool_ **fix**(_MdReport*_ report, _MdParamContainer*_ params)<br>_bool_ **fix**(_PyReport_ report, _ParamContainer_ params)||
+|_bool_ **Match**(_MdNode*_ node)<br>_bool_ **Match**(_PyNode_ node)|Return whether the node is a test target|
+|_bool_ **IsFixable**()<br>_bool_ **IsFixable**()|Return whether the tester can fix the node|
+|_MdParamContainer*_ **GetParameters**()<br>_ParamContainer_ **GetParameters**()|Return the ParamContainer of the tester|
+|_MdReport*_ **test**(_MdNode*_ node)<br>_PyReport_ **test**(_PyNode_ node)|Run the check and returns MdReport(PyReport) if there was a problem, otherwise returns nullptr(None)|
+|_bool_ **fix**(_MdReport*_ report, _MdParamContainer*_ params)<br>_bool_ **fix**(_PyReport_ report, _ParamContainer_ params)|Fix the given node|
   
   
 ## Node
   
-|c++                                         |python                      |
-|:-------------------------------------------|:---------------------------|
-|`MdNode(c++)`                                    |`Node(python)`                      |
-|_MObject_ **&object**()                     |_MObject_ **object**()      |
-|_string_ **name**()                         |_str_ **name**()            |
-|_string_ **type**()                         |_str_ **type**()            |
-|_bool_ **isDag**()                          |_bool_ **isDag**()          |
-|_void_ **parents**(_MdNodeContainer*_ out)  |_list_ **parents**()        |
-|_void_ **children**(_MdNodeContainer*_ out) |_list_ **children**()       |
-|_MDagPath_ **getPath**()                    |_MDagPath_ **getPath**()    |
-|_MFnDependencyNode&_ **dg**()               |_MFnDependencyNode_ **dg**()|
-|_MFnDagNode&_ **dag**()                     |_MFnDagNode_ **dag**()      |
+|`MdNode(c++)`<br>`Node(python)`                                      |                                     |
+|:--------------------------------------------------------------------|:------------------------------------|
+|_MObject_ **&object**()<br>_MObject_ **object**()                    |Return MObject of the node           |
+|_string_ **name**()<br>_str_ **name**()                              |Return the name of the node          |
+|_string_ **type**()<br>_str_ **type**()                              |Return the type of the node          |
+|_bool_ **isDag**()<br>_bool_ **isDag**()                             |Return whether the node is a dag node or not|
+|_void_ **parents**(_MdNodeContainer*_ out)<br>_list_ **parents**()   |Return parents of the node           |
+|_void_ **children**(_MdNodeContainer*_ out)<br>_list_ **children**() |Return children of the node          |
+|_MDagPath_ **getPath**()<br>_MDagPath_ **getPath**()                 |Return MDagPath of the node          |
+|_MFnDependencyNode&_ **dg**()<br>_MFnDependencyNode_ **dg**()        |Return MFnDependencyNode of the node |
+|_MFnDagNode&_ **dag**()<br>_MFnDagNode_ **dag**()                    |Return MFnDagNode of the node        |
   
   
 ## Report
   
-|c++                                                |python                                                |
-|:--------------------------------------------------|:-----------------------------------------------------|
-|`MdReport(c++)`                                         |`PyReport(python)`                                            |
-|**MdReport**(_MdNode*_ node)                       |_None_ **PyReport**(_Node_ node)                      |
-|**MdReport**(_MdNode*_ node, _MObject&_ components)|_None_ **PyReport**(_Node_ node, _MObject_ components)|
-|_MdNode*_ **node**()                               |_Node_ **node**()                                     |
-|_MObject&_ **components**()                        |_MObject_ **components**() **(MISSING)**              |
-|_void_ **addSelection**()                          |_None_ **addSelection**()                             |
-|_bool_ **hasComponents**()                         |_bool_ **hasComponents**()                            |
+|`MdReport(c++)`<br>`PyReport(python)`                              |                                         |
+|:------------------------------------------------------------------|:----------------------------------------|
+|**MdReport**(_MdNode*_ node)<br>_None_ **PyReport**(_Node_ node)   |Constructor with an error node|
+|**MdReport**(_MdNode*_ node, _MObject&_ components)<br>_None_ **PyReport**(_Node_ node, _MObject_ components)|Constructor with an error node and components|
+|_MdNode*_ **node**()<br>_Node_ **node**()                          |Return the node of the report|
+|_MObject&_ **components**()<br>_MObject_ **components**()          |Return MObject of the components|
+|_void_ **addSelection**()<br>_None_ **addSelection**()             |Add the error item to the active selection list|
+|_bool_ **hasComponents**()<br>_bool_ **hasComponents**()           |Return whether the report has components or not|
   
   
