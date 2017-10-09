@@ -6,7 +6,7 @@
 * [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#使用例)
 * [Karteを作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#karte)
 * [Custom Testerの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-tester)
-
+* [Reference](https://github.com/sol-ansano-kim/medic/wiki/Japaness#reference)
 ***
 
 # ビルド
@@ -242,4 +242,6 @@ fixが成功した場合はtrueを返します。
 fix用のparamterContainerを定義する場合はGetParametersメソッドをoverrideします。
 * (ParamContainer) GetParameters()
 
-***
+# Reference
+
+[Reference page](https://github.com/sol-ansano-kim/medic/wiki/Reference)
