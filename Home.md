@@ -7,7 +7,7 @@ Contents
 * [How to use medic](https://github.com/sol-ansano-kim/medic/wiki#usage)
 * [Writing a Karte](https://github.com/sol-ansano-kim/medic/wiki#karte)
 * [Writing a custom Tester](https://github.com/sol-ansano-kim/medic/wiki#custom-tester)
-* [Reference](https://github.com/sol-ansano-kim/medic/wiki#Reference)
+* [Reference](https://github.com/sol-ansano-kim/medic/wiki#reference)
 
 ***
 
