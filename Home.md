@@ -240,6 +240,6 @@ To define the parameterContainer for fix(), override GetParameters().
 * (ParamContainer) GetParameters()
 
 
-## Reference
+# Reference
 
 [Reference Page](https://github.com/sol-ansano-kim/medic/wiki/Reference)
