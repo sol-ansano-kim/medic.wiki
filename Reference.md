@@ -22,10 +22,10 @@
   
 |`MdTester(c++)`<br>`PyTester(python)`||
 |:-------------------------------------------------------------|:---------------------------------------|
-|_string_ **Name**()<br>_bool_ **Name**()||
-|_string_ **Description**()<br>_str_ **Description**()||
-|_bool_ **Match**(_MdNode*_ node)<br>_bool_ **Match**(_PyNode_ node)||
-|_bool_ **IsFixable**()<br>_bool_ **IsFixable**()||
+|_string_ **Name**()<br>_bool_ **Name**()|Return the name of tester|
+|_string_ **Description**()<br>_str_ **Description**()|Return the description of tester|
+|_bool_ **Match**(_MdNode*_ node)<br>_bool_ **Match**(_PyNode_ node)|Determines whether the node is a test target|
+|_bool_ **IsFixable**()<br>_bool_ **IsFixable**()|Return |
 |_MdParamContainer*_ **GetParameters**()<br>_ParamContainer_ **GetParameters**()||
 |_MdReport*_ **test**(_MdNode*_ node)<br>_PyReport_ **test**(_PyNode_ node)||
 |_bool_ **fix**(_MdReport*_ report, _MdParamContainer*_ params)<br>_bool_ **fix**(_PyReport_ report, _ParamContainer_ params)||
