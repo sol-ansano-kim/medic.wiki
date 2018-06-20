@@ -26,7 +26,7 @@
 |_dict_ **getOptions()**                          |Return current options                             |
 |_bool_ **setOptions(dict)**                      |Set current options                                |
 |_None_ **collectScene()** (override)             |Collect the scene context before test scene scope  |
-|_None_ ** collectAssets()** (override)           |Collect asset contexts before test asset scope     |
+|_None_ **collectAssets()** (override)            |Collect asset contexts before test asset scope     |
 
   
 ## Tester
