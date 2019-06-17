@@ -26,6 +26,12 @@ $ git submodule update --init
 ```sh
 $ scons with-maya=[Version or Maya install directory]
 ```
+windows
+```sh
+$ scons with-maya=[Version or Maya install directory] mscver=[Visual Studio Version]
+```
+
+
 
 ***
 
