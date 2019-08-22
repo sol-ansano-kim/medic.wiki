@@ -227,7 +227,7 @@ test()はチェックを行い、問題が見つかった場合はPyReportを、
         return "A Custom Tester"
     def Match(self, node):
         return node.object().hasFn(OpenMaya.MFn.kDagNode)
-    def tester(self, node):
+    def test(self, node):
         #return None
         return medic.PyReport(node)
 ```
