@@ -103,6 +103,10 @@ Get a karte.
 manager = medic.PluginManager()
 # manager.karte(<karte nane>)
 karte_all = manager.karte("All")
+
+# from v1.4.0
+# medic.Karte(<karte nane>)
+karte_all = medic.Karte("All")
 ```
 
 Create a Visitor.
@@ -113,16 +117,23 @@ visitor = medic.Visitor()
 Check single Tester
 ```python
 #tester = manager.tester(<tester name>)
-tester = manager.tester("HasLayer")
+tester = manager.tester("NGon")
 visitor.test(karte_all, tester)
 reports = visitor.report(tester)
-```
 
+# from v1.4.0
+# medic.Tester(<tester name>)
+tester = medic.Tester("NGon")
+```
+# 
 
 Check all Testers in the Karte.
 ```python
 visitor.testAll(karte_all)
 reports = visitor.reportAll()
+
+# from v1.4.0
+visitor.visitKarte(karte_all)
 ```
 
 # Karte
