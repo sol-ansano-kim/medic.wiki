@@ -96,6 +96,10 @@ karteを取得
 manager = medic.PluginManager()
 # manager.karte(<karte nane>)
 karte_all = manager.karte("All")
+
+# from v1.4.0
+# medic.Karte(<karte nane>)
+karte_all = medic.Karte("All")
 ```
 
 visitorの作成
@@ -109,6 +113,10 @@ testerを取得しテストする
 tester = manager.tester("HasLayer")
 visitor.test(karte_all, tester)
 reports = visitor.report(tester)
+
+#tester = medic.Tester(<tester name>)
+tester = medic.Tester("HasLayer")
+visitor.visitTester(tester)
 ```
 
 
@@ -116,6 +124,9 @@ karte毎テストする
 ```python
 visitor.testAll(karte_all)
 reports = visitor.reportAll()
+
+# from v1.4.0
+visitor.visitKarte(karte_all)
 ```
 
 
