@@ -7,7 +7,7 @@ Contents
 * [How to use medic](https://github.com/sol-ansano-kim/medic/wiki#usage)
 * [Writing a Karte](https://github.com/sol-ansano-kim/medic/wiki#karte)
 * [Writing a custom Tester](https://github.com/sol-ansano-kim/medic/wiki#custom-tester)
-* [Reference](https://github.com/sol-ansano-kim/medic/wiki#reference)
+<!-- * [Reference](https://github.com/sol-ansano-kim/medic/wiki#reference) -->
 
 ***
 
@@ -257,7 +257,7 @@ fix() returns true if it fixed successfully.
 To define the parameterContainer for fix(), override GetParameters().
 * (ParamContainer) GetParameters()
 
-
+<!--
 # Reference
 
-[Reference Page](https://github.com/sol-ansano-kim/medic/wiki/Reference)
+[Reference Page](https://github.com/sol-ansano-kim/medic/wiki/Reference) -->
