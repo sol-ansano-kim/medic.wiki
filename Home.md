@@ -124,6 +124,7 @@ reports = visitor.report(tester)
 # from v1.4.0
 # medic.Tester(<tester name>)
 tester = medic.Tester("NGon")
+visitor.visitTester(karte_all, tester)
 ```
 # 
 
