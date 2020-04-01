@@ -98,8 +98,8 @@ manager = medic.PluginManager()
 karte_all = manager.karte("All")
 
 # from v1.4.0
-# medic.Karte(<karte nane>)
-karte_all = medic.Karte("All")
+# medic.GetKarte(<karte nane>)
+karte_all = medic.GetKarte("All")
 ```
 
 visitorの作成
@@ -115,8 +115,8 @@ visitor.test(karte_all, tester)
 reports = visitor.report(tester)
 
 # from v1.4.0
-#tester = medic.Tester(<tester name>)
-tester = medic.Tester("NGon")
+#tester = medic.GetTester(<tester name>)
+tester = medic.GetTester("NGon")
 visitor.visitTester(tester)
 ```
 
