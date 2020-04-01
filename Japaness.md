@@ -110,13 +110,13 @@ visitor = medic.Visitor()
 testerを取得しテストする
 ```python
 #tester = manager.tester(<tester name>)
-tester = manager.tester("HasLayer")
+tester = manager.tester("NGon")
 visitor.test(karte_all, tester)
 reports = visitor.report(tester)
 
 # from v1.4.0
 #tester = medic.Tester(<tester name>)
-tester = medic.Tester("HasLayer")
+tester = medic.Tester("NGon")
 visitor.visitTester(tester)
 ```
 
