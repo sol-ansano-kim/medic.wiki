@@ -106,7 +106,7 @@ karte_all = manager.karte("All")
 
 # from v1.4.0
 # medic.Karte(<karte nane>)
-karte_all = medic.Karte("All")
+karte_all = medic.GetKarte("All")
 ```
 
 Create a Visitor.
@@ -123,7 +123,7 @@ reports = visitor.report(tester)
 
 # from v1.4.0
 # medic.Tester(<tester name>)
-tester = medic.Tester("NGon")
+tester = medic.GetTester("NGon")
 visitor.visitTester(karte_all, tester)
 ```
 # 
