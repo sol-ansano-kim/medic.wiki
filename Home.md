@@ -101,11 +101,11 @@ import medic
 Get a karte.
 ```python
 manager = medic.PluginManager()
-# manager.karte(<karte nane>)
+# manager.karte(<karte name>)
 karte_all = manager.karte("All")
 
 # from v1.4.0
-# medic.Karte(<karte nane>)
+# medic.GetKarte(<karte nane>)
 karte_all = medic.GetKarte("All")
 ```
 
@@ -122,7 +122,7 @@ visitor.test(karte_all, tester)
 reports = visitor.report(tester)
 
 # from v1.4.0
-# medic.Tester(<tester name>)
+# medic.GetTester(<tester name>)
 tester = medic.GetTester("NGon")
 visitor.visitTester(karte_all, tester)
 ```
