@@ -6,6 +6,7 @@
 * [medicの使用例](https://github.com/sol-ansano-kim/medic/wiki/Japaness#使用例)
 * [Karteを作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#karte)
 * [Custom Testerの作成](https://github.com/sol-ansano-kim/medic/wiki/Japaness#custom-tester)
+* [Release Notes](https://github.com/sol-ansano-kim/medic/blob/master/CHANGES.md)
 <!-- * [Reference](https://github.com/sol-ansano-kim/medic/wiki/Japaness#reference) -->
 ***
 
