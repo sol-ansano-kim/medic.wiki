@@ -14,7 +14,7 @@ Contents
 
 # Build
 * Required:
-[SCons](http://www.scons.org)
+[CMake](https://cmake.org)
 
 * Clone the Medic repository and update submodules.
 ```sh
@@ -23,15 +23,12 @@ $ cd medic
 $ git submodule update --init
 ```
 
-* Run the scons command.
+* Use CMake to build. If you need an example, see build.sh or build.bat
 ```sh
-$ scons with-maya=[Version or Maya install directory]
+mkdir .build
+cmake -S . -B .build -DCMAKE_INSTALL_PREFIX=.\release -DMAYA_VERSION=[Maya version]
+cmake --build .build --config Release --target install
 ```
-windows
-```sh
-$ scons with-maya=[Version or Maya install directory] mscver=[Visual Studio Version]
-```
-
 
 
 ***
