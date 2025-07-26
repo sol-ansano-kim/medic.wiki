@@ -12,7 +12,7 @@
 
 # ビルド
 * Required:
-[SCons](http://www.scons.org)
+[CMake](https://cmake.org)
 
 * Medicのrepositoryとそのsubmoduleをclone・更新します。
 ```sh
@@ -21,9 +21,11 @@ $ cd medic
 $ git submodule update --init
 ```
 
-* ビルドコマンドを実行します。
+* cmakeでビルドを行います。使用例が必要な場合はbuild.sh, build.batを参考にしてください
 ```sh
-$ scons with-maya=[Version or Maya install directory]
+mkdir .build
+cmake -S . -B .build -DCMAKE_INSTALL_PREFIX=./release -DMAYA_VERSION=[Maya version]
+cmake --build .build --config Release --target install
 ```
 
 ***
