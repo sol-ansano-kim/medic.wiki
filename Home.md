@@ -26,7 +26,7 @@ $ git submodule update --init
 * Use CMake to build. If you need an example, see build.sh or build.bat
 ```sh
 mkdir .build
-cmake -S . -B .build -DCMAKE_INSTALL_PREFIX=.\release -DMAYA_VERSION=[Maya version]
+cmake -S . -B .build -DCMAKE_INSTALL_PREFIX=./release -DMAYA_VERSION=[Maya version]
 cmake --build .build --config Release --target install
 ```
 
